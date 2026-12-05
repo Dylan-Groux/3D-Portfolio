@@ -22,6 +22,16 @@ export const myArticles: Article[] = [
     tags: ['JavaScript', 'Web', 'YouTube'],
     href: 'articles/le-langage-du-navigateur.html',
   },
+  {
+    id: 2,
+    title: "Refaire un site avec l'IA",
+    date: 'Déc. 2026',
+    readTime: '5 min',
+    excerpt:
+      "Compagnon de la vidéo devdecod3d : comment retaper simplement un site mal conçu grâce à l'intelligence artificielle, avec le résultat consultable en direct.",
+    tags: ['IA', 'Web', 'YouTube'],
+    href: 'articles/refaire-un-site-avec-ia.html',
+  },
 ];
 
 export const myProjects = [
